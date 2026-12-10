@@ -1,0 +1,12 @@
+scikit-learn
+tensorflow
+imblearn
+numpy
+pandas
+matplotlib
+seaborn
+astropy
+ipykernel
+pyarrow
+optuna
+xgboost
